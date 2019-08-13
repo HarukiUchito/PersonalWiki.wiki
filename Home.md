@@ -16,7 +16,7 @@ includedir=${prefix}/include
 Name: pkgname
 Description: pkgname
 Version: 1.0.0
-Libs: -L${libdir} -lgtest -lpthread
+Libs: -L${libdir} -lpthread
 Cflags: -I${includedir}
 ```
 includedirにライブラリのincludeフォルダ内のファイル，libdirに指定した場所に，lib*.aを配置する．  
